@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "The Hybrid Universe: Both Discrete and Continuous"
+  # URL slug (optional)
+  slug: 14-the-hybrid-universe
+  # Listing excerpt (optional)
+  excerpt: "Fields vs particles—how physics holds both continuous and discrete pictures in tension."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 14. The Hybrid Universe: Both Discrete and Continuous
 
 **Fields vs Particles — A Balanced View of Reality**

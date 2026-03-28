@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "What is a Wave? A Function in Motion"
+  # URL slug (optional)
+  slug: 6-what-is-a-wave
+  # Listing excerpt (optional)
+  excerpt: "Waves as oscillation in space and time—and mathematically, a function of position and time."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 6. What is a Wave? A Function in Motion
 
 A wave is one of the most beautiful ideas in all of science.

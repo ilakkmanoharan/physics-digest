@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Are Waves Truly Continuous?"
+  # URL slug (optional)
+  slug: 7-are-waves-truly-continuous
+  # Listing excerpt (optional)
+  excerpt: "Smooth sine waves and ripples feel continuous—but do waves stay continuous at every scale?"
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 7. Are Waves Truly Continuous?
 
 ![Image](https://www.investopedia.com/thmb/vk0vPdxAzOWrAi1f4N_pvoVCOa4%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29/dotdash_Final_Sine_Wave_Feb_2020-01-b1a62c4514c34f578c5875f4d65c15af.jpg)

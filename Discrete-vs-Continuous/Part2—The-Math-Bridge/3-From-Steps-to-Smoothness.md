@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "From Steps to Smoothness: How Discrete Becomes Continuous"
+  # URL slug (optional)
+  slug: 3-from-steps-to-smoothness
+  # Listing excerpt (optional)
+  excerpt: "How motion, curves, and waves that look continuous can be built from discrete steps so fine the seams disappear."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## Part 2 — The Math Bridge
 
 ### 3. From Steps to Smoothness: How Discrete Becomes Continuous

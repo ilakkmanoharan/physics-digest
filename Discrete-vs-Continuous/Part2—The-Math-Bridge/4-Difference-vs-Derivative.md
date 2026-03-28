@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Difference vs Derivative: The Birth of Calculus"
+  # URL slug (optional)
+  slug: 4-difference-vs-derivative
+  # Listing excerpt (optional)
+  excerpt: "From step changes (Δx) to instantaneous rate of change—the question that launches calculus."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## Part 4 — Difference vs Derivative: The Birth of Calculus
 
 There is a moment in mathematics where everything changes.

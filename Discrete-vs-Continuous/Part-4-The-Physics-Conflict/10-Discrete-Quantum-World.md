@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Discrete Quantum World: The Smallest Scale of Reality"
+  # URL slug (optional)
+  slug: 10-discrete-quantum-world
+  # Listing excerpt (optional)
+  excerpt: "Quantum physics—energy, particles, and reality chunked and quantized at the smallest scales."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 10. Discrete Quantum World: The Smallest Scale of Reality
 
 For centuries, physics believed in a **smooth, continuous universe**—a world where everything could be divided endlessly.

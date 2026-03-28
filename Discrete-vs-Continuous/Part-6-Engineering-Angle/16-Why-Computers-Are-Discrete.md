@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Why Computers Are Discrete but Model a Continuous World"
+  # URL slug (optional)
+  slug: 16-why-computers-are-discrete
+  # Listing excerpt (optional)
+  excerpt: "Bits and discrete machines approximating continuous oceans, weather, and waves—and why that works."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 16. Why Computers Are Discrete but Model a Continuous World
 
 At first glance, there’s a contradiction:

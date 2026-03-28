@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "The Big Problem: Continuous vs Discrete Can’t Both Be Fully True"
+  # URL slug (optional)
+  slug: 11-the-big-problem
+  # Listing excerpt (optional)
+  excerpt: "Smooth GR and granular quantum mechanics both work—together they expose one of the deepest tensions in physics."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## **11. The Big Problem: Continuous vs Discrete Can’t Both Be Fully True**
 
 At this point, we’ve built two powerful pictures of reality:

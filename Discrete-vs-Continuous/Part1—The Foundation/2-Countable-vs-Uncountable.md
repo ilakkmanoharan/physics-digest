@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Countable vs Uncountable: Why Continuous is “More Infinite”"
+  # URL slug (optional)
+  slug: 2-countable-vs-uncountable
+  # Listing excerpt (optional)
+  excerpt: "Infinity is not one size—mathematics shows countable vs uncountable infinity and why the continuous real line is “larger.”"
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## Part 2 — Countable vs Uncountable
 
 ### Why Continuous is “More Infinite”

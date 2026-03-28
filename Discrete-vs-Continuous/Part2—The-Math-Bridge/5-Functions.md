@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Functions: The Language of Continuous Reality"
+  # URL slug (optional)
+  slug: 5-functions
+  # Listing excerpt (optional)
+  excerpt: "What a function is, why it underpins calculus and physics, and how inputs map to outputs."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 5. Functions: The Language of Continuous Reality
 
 Before calculus, before physics equations, before waves—there is one idea that quietly powers everything:

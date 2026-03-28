@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "When Waves Become Particles: The Quantum Twist"
+  # URL slug (optional)
+  slug: 8-when-waves-become-particles
+  # Listing excerpt (optional)
+  excerpt: "The quantum twist—where the comfortable continuous wave picture meets particle behavior."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 8. When Waves Become Particles: The Quantum Twist
 
 *The first crack in a perfectly smooth universe*

@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Discrete vs Continuous: Two Ways to Describe the World"
+  # URL slug (optional)
+  slug: 1-discrete-vs-continuous
+  # Listing excerpt (optional)
+  excerpt: "Two fundamentally different ways to describe anything—as separate pieces or a smooth whole—and how discrete vs continuous shapes physics, computing, and thought."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## Part 1 — The Foundation
 
 # Discrete vs Continuous: Two Ways to Describe the World

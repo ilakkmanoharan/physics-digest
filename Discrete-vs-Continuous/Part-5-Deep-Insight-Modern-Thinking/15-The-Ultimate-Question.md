@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "The Ultimate Question: Is Reality Digital or Analog?"
+  # URL slug (optional)
+  slug: 15-the-ultimate-question
+  # Listing excerpt (optional)
+  excerpt: "From dots vs lines to spacetime and quantization—synthesizing the journey into one question about the nature of reality."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 15. The Ultimate Question: Is Reality Digital or Analog?
 
 ![Image](https://www.researchgate.net/publication/263875288/figure/fig1/AS%3A557696475516928%401509976609022/Pixelated-map-showing-a-comparison-of-a-gradient-measure-u-b-smoothed-gradient.png)

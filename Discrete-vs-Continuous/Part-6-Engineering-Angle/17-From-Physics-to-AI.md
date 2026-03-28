@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "From Physics to AI: Discrete Data, Continuous Models"
+  # URL slug (optional)
+  slug: 17-from-physics-to-ai
+  # Listing excerpt (optional)
+  excerpt: "How physics and AI both infer continuous reality from discrete samples—data, models, and learning."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 17. From Physics to AI: Discrete Data, Continuous Models
 
 At first glance, **AI and physics seem like different worlds**.

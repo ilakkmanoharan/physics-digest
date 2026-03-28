@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Continuous Spacetime: Einstein’s View of the Universe"
+  # URL slug (optional)
+  slug: 9-continuous-spacetime
+  # Listing excerpt (optional)
+  excerpt: "Gravity as geometry—how general relativity treats spacetime as smooth and continuous."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 🔹 Part 4 — The Physics Conflict
 
 ## 9. Continuous Spacetime: Einstein’s View of the Universe

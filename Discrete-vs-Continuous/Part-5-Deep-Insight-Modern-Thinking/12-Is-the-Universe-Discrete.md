@@ -1,3 +1,28 @@
+---
+# Optional Publish Desk block for GitHub sync — see private/article-template.md comments in repo docs or remove this fence entirely for default sync behavior.
+
+publish_desk_active: true
+
+publish_desk:
+  # Display title
+  title: "Is the Universe Discrete? (Digital Physics Perspective)"
+  # URL slug (optional)
+  slug: 12-is-the-universe-discrete
+  # Listing excerpt (optional)
+  excerpt: "Digital physics and the idea that the universe might be fundamentally discrete—with continuity as approximation."
+  # Category slug (sync creates category if needed)
+  category: longform
+  tags:
+    - essay
+    - culture
+  # true = premium-only (`premiumOnly` on content). Omit or false = free.
+  premium: false
+  # Magazine slugs from your dashboard; one article can list many magazines.
+  magazines:
+    - my-magazine-slug
+    - weekly-roundup
+---
+
 ## 🔹 Part 5 — Deep Insight & Modern Thinking
 
 ### 12. Is the Universe Discrete? (Digital Physics Perspective)
